@@ -1,0 +1,5 @@
+What is monthly revenue by month?
+Which products have the highest revenue?
+What is the refund rate by product category?
+Who are the top customers by revenue?
+What is daily order volume?
